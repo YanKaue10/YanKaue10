@@ -22,7 +22,7 @@ Estudante de Engenharia de Software e desenvolvedor back-end com foco em **Java 
 |---|---|---|
 | [UniTask](https://github.com/YanKaue10/UniTask) | Plataforma para estudantes organizarem disciplinas, provas e trabalhos | React · Vite · Tailwind |
 | [controle-gastos](https://github.com/YanKaue10/controle-gastos) | Controle de despesas pessoais com cadastro, listagem e filtro por categoria | Angular · TypeScript · Tailwind |
-| [wheather-app](https://github.com/YanKaue10/wheather-app) | Consulta de clima por cidade consumindo API de previsão do tempo | React · Tailwind |
+| [weather-app](https://github.com/YanKaue10/weather-app) | Consulta de clima por cidade consumindo API de previsão do tempo | React · Tailwind |
 
 ## 🛠️ Tecnologias
 
